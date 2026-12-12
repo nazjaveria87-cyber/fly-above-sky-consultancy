@@ -1,0 +1,46 @@
+<svg width="240" height="160" viewBox="0 0 240 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="heroPlaneBody" x1="20" y1="80" x2="220" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CBD5E1" />
+      <stop offset="45%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#E2E8F0" />
+    </linearGradient>
+    <linearGradient id="heroPlaneGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE082" />
+      <stop offset="50%" stop-color="#E9AE18" />
+      <stop offset="100%" stop-color="#A87408" />
+    </linearGradient>
+    <filter id="heroPlaneShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#040B1C" flood-opacity="0.55" />
+    </filter>
+  </defs>
+  <g filter="url(#heroPlaneShadow)" transform="rotate(-14 120 80)">
+    <!-- Tail Fin -->
+    <path d="M46 72L28 36L46 38L72 70L46 72Z" fill="url(#heroPlaneGold)" />
+    <!-- Rear Stabilizer -->
+    <path d="M44 82L26 96L42 98L60 84L44 82Z" fill="#CBD5E1" />
+    <!-- Main Far Wing -->
+    <path d="M110 68L92 26L112 28L142 68H110Z" fill="#E2E8F0" stroke="url(#heroPlaneGold)" stroke-width="1.2" />
+    <!-- Fuselage -->
+    <path d="M36 74C52 66 138 60 186 64C208 66 220 72 222 76C220 81 206 86 184 88C136 92 54 88 36 80L32 77L36 74Z" fill="url(#heroPlaneBody)" />
+    <!-- Golden Stripe along Fuselage -->
+    <path d="M46 78C86 76 150 73 206 74" stroke="url(#heroPlaneGold)" stroke-width="3" stroke-linecap="round" />
+    <!-- Cockpit Windows -->
+    <path d="M192 68C201 69 208 71 212 73L200 74L192 68Z" fill="#0B1B40" />
+    <!-- Cabin Windows -->
+    <g fill="#0B1B40" opacity="0.8">
+      <circle cx="96" cy="73" r="2.1" />
+      <circle cx="106" cy="72.5" r="2.1" />
+      <circle cx="116" cy="72" r="2.1" />
+      <circle cx="126" cy="71.5" r="2.1" />
+      <circle cx="136" cy="71" r="2.1" />
+      <circle cx="146" cy="70.8" r="2.1" />
+      <circle cx="156" cy="70.5" r="2.1" />
+      <circle cx="166" cy="70.5" r="2.1" />
+    </g>
+    <!-- Near Swept Wing -->
+    <path d="M108 82L78 134L98 136L146 82H108Z" fill="url(#heroPlaneGold)" />
+    <!-- Engine Nacelle -->
+    <rect x="106" y="96" width="24" height="10" rx="5" fill="#10234B" stroke="url(#heroPlaneGold)" stroke-width="1.2" />
+  </g>
+</svg>

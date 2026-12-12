@@ -1,0 +1,16 @@
+<svg width="560" height="440" viewBox="0 0 560 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mapGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE082" />
+      <stop offset="50%" stop-color="#E9AE18" />
+      <stop offset="100%" stop-color="#B07908" />
+    </linearGradient>
+  </defs>
+  <path d="M70 260L280 150L490 260L280 370L70 260Z" fill="#10234B" stroke="#E9AE18" stroke-opacity="0.45" stroke-width="2" />
+  <path d="M130 290C200 250 240 280 280 245" stroke="url(#mapGold)" stroke-width="5" stroke-linecap="round" />
+  <!-- Office Tower -->
+  <rect x="248" y="154" width="64" height="92" rx="6" fill="#18387A" stroke="url(#mapGold)" stroke-width="2" />
+  <!-- Pin -->
+  <path d="M280 62C260 62 244 78 244 98C244 125 280 156 280 156C280 156 316 125 316 98C316 78 300 62 280 62Z" fill="url(#mapGold)" />
+  <circle cx="280" cy="96" r="13" fill="#0B1B40" />
+</svg>

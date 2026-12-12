@@ -1,0 +1,563 @@
+/* ==========================================================================
+   Fly Above Sky Consultancy — 3D Coverflow Destination Mega Menu Styles
+   Scoped strictly to destination mega menu & mobile coverflow drawer.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   DESKTOP MEGA MENU CONTAINER
+   -------------------------------------------------------------------------- */
+.dest-mega-menu {
+  position: fixed;
+  top: 85px;
+  left: 50%;
+  width: min(1200px, 92vw);
+  max-height: min(575px, calc(100vh - 102px));
+  transform: translate3d(-50%, -14px, 0) scale(0.975);
+  transform-origin: top center;
+  background: radial-gradient(circle at 50% 0%, #152D63 0%, #10234B 48%, #0B1B40 100%);
+  border-radius: 26px;
+  border: 1px solid rgba(233, 174, 24, 0.35);
+  box-shadow:
+    0 32px 72px rgba(4, 11, 31, 0.45),
+    0 10px 28px rgba(11, 27, 64, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  padding: 1.35rem 1.75rem 1.2rem;
+  z-index: 1050;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition:
+    opacity 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 0.38s ease;
+}
+
+.navbar-wrapper.scrolled .dest-mega-menu {
+  top: 84px;
+}
+
+.dest-mega-menu.open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translate3d(-50%, 0, 0) scale(1);
+}
+
+/* Invisible hover bridge so moving mouse down from navbar trigger never drops hover */
+.dest-mega-hover-bridge {
+  position: absolute;
+  top: -20px;
+  left: 0;
+  right: 0;
+  height: 22px;
+}
+
+.dest-mega-ambient {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 50% 45%, rgba(233, 174, 24, 0.14), transparent 55%),
+    radial-gradient(circle at 12% 20%, rgba(96, 165, 250, 0.1), transparent 45%),
+    radial-gradient(circle at 88% 80%, rgba(233, 174, 24, 0.1), transparent 45%);
+  pointer-events: none;
+}
+
+/* Header */
+.dest-mega-header {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.dest-mega-header-text {
+  text-align: center;
+  flex: 1;
+  padding-left: 2.5rem;
+}
+
+.dest-mega-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #E9AE18;
+  margin-bottom: 0.25rem;
+}
+
+.dest-mega-globe-icon {
+  animation: destMegaSpin 14s linear infinite;
+}
+
+@keyframes destMegaSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.dest-mega-title {
+  font-size: clamp(1.25rem, 2vw, 1.58rem);
+  font-weight: 800;
+  color: #FFFFFF;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.18rem;
+}
+
+.dest-mega-subtitle {
+  font-size: 0.88rem;
+  color: rgba(243, 246, 252, 0.76);
+}
+
+.dest-mega-close-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.22s ease;
+}
+
+.dest-mega-close-btn:hover {
+  background-color: #E9AE18;
+  border-color: #E9AE18;
+  color: #0B1B40;
+}
+
+.dest-mega-close-btn:focus-visible {
+  outline: 2.5px solid #E9AE18;
+  outline-offset: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   3D COVERFLOW STAGE & CARDS
+   -------------------------------------------------------------------------- */
+.cf-wrapper {
+  --cf-card-w: 258px;
+  --cf-card-h: 322px;
+  --cf-step-1: 194px;
+  --cf-step-2: 344px;
+  --cf-step-3: 440px;
+  position: relative;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  user-select: none;
+}
+
+.cf-stage {
+  position: relative;
+  width: 100%;
+  height: calc(var(--cf-card-h) + 22px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1450px;
+  touch-action: pan-y;
+  cursor: grab;
+}
+
+.cf-stage:active {
+  cursor: grabbing;
+}
+
+.cf-track {
+  position: relative;
+  width: var(--cf-card-w);
+  height: var(--cf-card-h);
+  transform-style: preserve-3d;
+}
+
+.cf-card {
+  position: absolute;
+  inset: 0;
+  width: var(--cf-card-w);
+  height: var(--cf-card-h);
+  border-radius: 22px;
+  overflow: hidden;
+  background-color: #0B1B40;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 20px 44px rgba(4, 11, 31, 0.52);
+  transform-style: preserve-3d;
+  transition:
+    transform 0.52s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.45s ease,
+    filter 0.45s ease,
+    border-color 0.3s ease,
+    box-shadow 0.35s ease;
+  will-change: transform, opacity;
+  cursor: pointer;
+}
+
+.cf-card.active {
+  border: 2px solid rgba(233, 174, 24, 0.85);
+  box-shadow:
+    0 28px 60px rgba(3, 8, 22, 0.65),
+    0 0 28px rgba(233, 174, 24, 0.25);
+  cursor: default;
+}
+
+.cf-card.active:hover {
+  border-color: #F7C948;
+  box-shadow:
+    0 32px 68px rgba(3, 8, 22, 0.72),
+    0 0 34px rgba(233, 174, 24, 0.34);
+}
+
+.cf-card.is-hidden {
+  pointer-events: none;
+}
+
+.cf-card-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cf-card.active:hover .cf-card-img {
+  transform: scale(1.07);
+}
+
+.cf-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(11, 27, 64, 0.14) 0%,
+    rgba(11, 27, 64, 0.28) 42%,
+    rgba(7, 17, 42, 0.92) 100%
+  );
+  pointer-events: none;
+}
+
+.cf-card-top {
+  position: relative;
+  z-index: 2;
+  padding: 0.9rem 0.95rem;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.cf-flag-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.34rem 0.72rem;
+  border-radius: 9999px;
+  background: rgba(11, 27, 64, 0.78);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #FFFFFF;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.cf-card-body {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 3;
+  padding: 1.15rem 1.15rem 1.2rem;
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  gap: 0.48rem;
+}
+
+.cf-card-heading {
+  font-size: 1.32rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  line-height: 1.15;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+.cf-card:not(.active) .cf-card-heading {
+  font-size: 1.08rem;
+}
+
+.cf-card-desc {
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: rgba(243, 246, 252, 0.88);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.cf-card-cta {
+  margin-top: 0.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  width: 100%;
+  padding: 0.62rem 1rem;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #E9AE18 0%, #F7C948 100%);
+  color: #0B1B40;
+  font-size: 0.84rem;
+  font-weight: 800;
+  box-shadow: 0 8px 20px rgba(233, 174, 24, 0.35);
+  transition: transform 0.22s ease, filter 0.22s ease;
+}
+
+.cf-card-cta:hover {
+  filter: brightness(1.06);
+  color: #0B1B40;
+  transform: translateY(-1px);
+}
+
+.cf-card-cta:focus-visible {
+  outline: 2.5px solid #FFFFFF;
+  outline-offset: 2px;
+}
+
+.cf-card-cta-arrow {
+  transition: transform 0.25s ease;
+}
+
+.cf-card-cta:hover .cf-card-cta-arrow {
+  transform: translateX(4px);
+}
+
+/* Prev / Next Circular Arrow Controls */
+.cf-nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 65;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  color: #0B1B40;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 26px rgba(4, 11, 31, 0.4);
+  transition: all 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cf-nav-prev {
+  left: 1rem;
+}
+
+.cf-nav-next {
+  right: 1rem;
+}
+
+.cf-nav-btn:hover {
+  background: #E9AE18;
+  border-color: #E9AE18;
+  color: #0B1B40;
+  transform: translateY(-50%) scale(1.08);
+}
+
+.cf-nav-btn:active {
+  transform: translateY(-50%) scale(0.95);
+}
+
+.cf-nav-btn:focus-visible {
+  outline: 3px solid #E9AE18;
+  outline-offset: 2px;
+}
+
+.cf-nav-btn.is-mobile {
+  width: 34px;
+  height: 34px;
+}
+
+.cf-nav-btn.is-mobile.cf-nav-prev {
+  left: 0.25rem;
+}
+
+.cf-nav-btn.is-mobile.cf-nav-next {
+  right: 0.25rem;
+}
+
+/* Pagination Dots */
+.cf-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.48rem;
+  margin-top: 0.55rem;
+}
+
+.cf-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  background-color: rgba(255, 255, 255, 0.28);
+  transition: width 0.28s ease, background-color 0.28s ease;
+}
+
+.cf-dot:hover {
+  background-color: rgba(233, 174, 24, 0.65);
+}
+
+.cf-dot.active {
+  width: 24px;
+  background-color: #E9AE18;
+}
+
+.cf-dot:focus-visible {
+  outline: 2px solid #FFFFFF;
+  outline-offset: 2px;
+}
+
+/* Footer CTA inside Mega Menu */
+.dest-mega-footer {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  justify-content: center;
+  margin-top: 0.65rem;
+}
+
+.dest-mega-view-all-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.55rem 1.25rem;
+  border-radius: 9999px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(233, 174, 24, 0.45);
+  color: #FFFFFF;
+  font-size: 0.84rem;
+  font-weight: 700;
+  transition: all 0.25s ease;
+}
+
+.dest-mega-view-all-btn:hover {
+  background-color: #E9AE18;
+  border-color: #E9AE18;
+  color: #0B1B40;
+}
+
+.dest-mega-view-all-arrow {
+  transition: transform 0.25s ease;
+}
+
+.dest-mega-view-all-btn:hover .dest-mega-view-all-arrow {
+  transform: translateX(4px);
+}
+
+/* --------------------------------------------------------------------------
+   MOBILE DRAWER DEDICATED 3D COVERFLOW
+   -------------------------------------------------------------------------- */
+.mobile-dest-coverflow-box {
+  background: radial-gradient(circle at 50% 0%, #152D63 0%, #0B1B40 100%);
+  border-radius: 18px;
+  border: 1px solid rgba(233, 174, 24, 0.35);
+  padding: 0.85rem 0.45rem 0.9rem;
+  margin: 0.25rem 0 0.5rem;
+  overflow: hidden;
+}
+
+.cf-wrapper.is-mobile {
+  --cf-card-w: 186px;
+  --cf-card-h: 242px;
+  --cf-step-1: 72px;
+  --cf-step-2: 112px;
+  --cf-step-3: 130px;
+}
+
+.cf-wrapper.is-mobile .cf-card-heading {
+  font-size: 1.08rem;
+}
+
+.cf-wrapper.is-mobile .cf-card-desc {
+  font-size: 0.72rem;
+  -webkit-line-clamp: 2;
+}
+
+.cf-wrapper.is-mobile .cf-card-cta {
+  padding: 0.5rem 0.75rem;
+  font-size: 0.76rem;
+}
+
+.mobile-dest-view-all-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 0.75rem;
+}
+
+/* --------------------------------------------------------------------------
+   RESPONSIVE BREAKPOINTS (LAPTOP / TABLET / SHORT VIEWPORTS)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1120px) {
+  .cf-wrapper {
+    --cf-card-w: 235px;
+    --cf-card-h: 298px;
+    --cf-step-1: 162px;
+    --cf-step-2: 288px;
+    --cf-step-3: 365px;
+  }
+}
+
+@media (max-width: 920px) {
+  .cf-wrapper {
+    --cf-card-w: 220px;
+    --cf-card-h: 280px;
+    --cf-step-1: 148px;
+    --cf-step-2: 240px;
+  }
+
+  .cf-card.is-outer {
+    opacity: 0 !important;
+    pointer-events: none;
+  }
+}
+
+@media (max-height: 700px) {
+  .dest-mega-menu {
+    padding: 0.95rem 1.4rem 0.9rem;
+  }
+
+  .cf-wrapper {
+    --cf-card-w: 224px;
+    --cf-card-h: 272px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dest-mega-menu,
+  .cf-card,
+  .cf-card-img,
+  .cf-nav-btn,
+  .cf-dot {
+    transition: none !important;
+  }
+
+  .dest-mega-globe-icon {
+    animation: none !important;
+  }
+}

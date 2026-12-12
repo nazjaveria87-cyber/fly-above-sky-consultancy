@@ -1,0 +1,73 @@
+<svg width="640" height="480" viewBox="0 0 640 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="internGlow" cx="50%" cy="52%" r="50%">
+      <stop offset="0%" stop-color="#E9AE18" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#FDF9EE" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="laptopBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="55%" stop-color="#D7E0EE" />
+      <stop offset="100%" stop-color="#AAB9D0" />
+    </linearGradient>
+    <linearGradient id="screenNavy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18387A" />
+      <stop offset="100%" stop-color="#0B1B40" />
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE082" />
+      <stop offset="50%" stop-color="#E9AE18" />
+      <stop offset="100%" stop-color="#B07908" />
+    </linearGradient>
+    <filter id="internShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0B1B40" flood-opacity="0.18" />
+    </filter>
+  </defs>
+
+  <ellipse cx="320" cy="255" rx="250" ry="185" fill="url(#internGlow)" />
+  <ellipse cx="320" cy="378" rx="205" ry="26" fill="#0B1B40" opacity="0.09" />
+
+  <!-- Open Modern Isometric Laptop -->
+  <g filter="url(#internShadow)">
+    <!-- Screen Lid -->
+    <path d="M222 126L412 90L456 244L266 280L222 126Z" fill="#0E2049" stroke="#CBD5E1" stroke-width="3" />
+    <path d="M234 134L404 102L443 238L273 270L234 134Z" fill="url(#screenNavy)" />
+    <!-- Abstract UI cards on screen -->
+    <rect x="262" y="148" width="90" height="44" rx="6" transform="rotate(-11 262 148)" fill="#1E4390" />
+    <rect x="275" y="202" width="120" height="10" rx="5" transform="rotate(-11 275 202)" fill="url(#goldTrim)" opacity="0.9" />
+    <rect x="280" y="220" width="84" height="8" rx="4" transform="rotate(-11 280 220)" fill="#93C5FD" opacity="0.5" />
+    <circle cx="384" cy="148" r="16" fill="url(#goldTrim)" opacity="0.88" />
+
+    <!-- Keyboard Base -->
+    <path d="M168 312L266 280L456 244L358 294L168 312Z" fill="url(#laptopBody)" />
+    <path d="M168 312L358 294L456 244L492 318L298 370L168 312Z" fill="url(#laptopBody)" stroke="#BAC7DC" stroke-width="1.2" />
+    <path d="M168 312L298 370V380L168 322V312Z" fill="#95A6C2" />
+    <path d="M298 370L492 318V328L298 380V370Z" fill="#AEBDD6" />
+    <!-- Keyboard recess -->
+    <path d="M214 306L348 272L420 302L286 338L214 306Z" fill="#1E293B" opacity="0.85" />
+    <!-- Trackpad -->
+    <path d="M312 332L364 318L392 330L340 344L312 332Z" fill="#CBD5E1" stroke="#94A3B8" stroke-width="1" />
+  </g>
+
+  <!-- Employee ID Badge with Lanyard -->
+  <g filter="url(#internShadow)" transform="rotate(-10 155 245)">
+    <path d="M135 128L155 180L175 128" stroke="#0B1B40" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <rect x="148" y="176" width="14" height="14" rx="3" fill="url(#goldTrim)" />
+    <rect x="108" y="188" width="94" height="128" rx="12" fill="#FFFFFF" stroke="#0B1B40" stroke-width="2.5" />
+    <rect x="108" y="188" width="94" height="28" rx="12" fill="#0B1B40" />
+    <rect x="108" y="204" width="94" height="12" fill="#0B1B40" />
+    <circle cx="155" cy="248" r="18" fill="#E2E8F0" stroke="url(#goldTrim)" stroke-width="2.5" />
+    <circle cx="155" cy="243" r="6" fill="#0B1B40" />
+    <path d="M143 261C146 254 164 254 167 261" fill="#0B1B40" />
+    <rect x="128" y="278" width="54" height="7" rx="3.5" fill="#0B1B40" />
+    <rect x="136" y="292" width="38" height="5" rx="2.5" fill="#E9AE18" />
+  </g>
+
+  <!-- Minimalist Notebook & Gold Pen -->
+  <g filter="url(#internShadow)" transform="rotate(12 490 280)">
+    <rect x="444" y="218" width="92" height="120" rx="10" fill="#0B1B40" stroke="url(#goldTrim)" stroke-width="2" />
+    <rect x="454" y="220" width="8" height="116" fill="url(#goldTrim)" opacity="0.85" />
+    <rect x="476" y="246" width="44" height="26" rx="4" fill="#152D59" stroke="url(#goldTrim)" stroke-width="1.2" />
+    <!-- Gold Pen -->
+    <rect x="546" y="224" width="10" height="96" rx="5" transform="rotate(8 546 224)" fill="url(#goldTrim)" />
+  </g>
+</svg>

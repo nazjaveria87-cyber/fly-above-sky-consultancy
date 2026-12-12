@@ -1,0 +1,243 @@
+/* ==========================================================================
+   Fly Above Sky Consultancy - Responsive Breakpoints
+   ========================================================================== */
+
+/* Tablet & Smaller Laptops (<= 1024px) */
+@media (max-width: 1024px) {
+  .section {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .hero-slider-container {
+    height: 580px;
+  }
+
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 2rem;
+  }
+
+  /* Horizontal timeline adjust */
+  .timeline-horizontal {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 2.5rem;
+  }
+
+  .timeline-horizontal::before {
+    display: none;
+  }
+}
+
+/* Tablets & Large Phones (<= 768px) */
+@media (max-width: 768px) {
+  .top-bar-right {
+    display: none;
+  }
+
+  .top-bar-inner {
+    justify-content: center;
+  }
+
+  .navbar-container {
+    height: 72px;
+  }
+
+  .navbar-logo-img {
+    height: 48px;
+  }
+
+  .brand-title {
+    font-size: 1.05rem;
+  }
+
+  .brand-tagline {
+    font-size: 0.65rem;
+  }
+
+  .nav-menu {
+    display: none;
+  }
+
+  .mobile-toggle {
+    display: block;
+  }
+
+  .navbar-actions .btn {
+    display: none;
+  }
+
+  .hero-slider-container {
+    height: 540px;
+  }
+
+  .hero-content {
+    padding: 1.5rem 0;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+    line-height: 1.22;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+    margin-bottom: 1.75rem;
+  }
+
+  .hero-cta-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+  }
+
+  .slider-control-btn {
+    display: none;
+  }
+
+  .features-grid,
+  .services-grid,
+  .destinations-grid,
+  .scholarship-highlight-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  /* Vertical Timeline for Mobile */
+  .timeline-horizontal {
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+    position: relative;
+    padding-left: 1.5rem;
+  }
+
+  .timeline-horizontal::after {
+    content: '';
+    position: absolute;
+    top: 10px;
+    bottom: 10px;
+    left: 45px;
+    width: 3px;
+    background: linear-gradient(180deg, var(--color-gold) 0%, var(--color-primary-navy) 100%);
+    z-index: 1;
+  }
+
+  .timeline-step {
+    flex-direction: row;
+    align-items: flex-start;
+    text-align: left;
+    gap: 1.25rem;
+  }
+
+  .timeline-step-badge {
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    margin-bottom: 0;
+  }
+
+  .timeline-step-content {
+    flex-grow: 1;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  .footer-legal-links {
+    justify-content: center;
+  }
+
+  .floating-whatsapp-container {
+    bottom: 1.5rem;
+    right: 1.25rem;
+  }
+
+  .floating-whatsapp-btn {
+    width: 54px;
+    height: 54px;
+  }
+
+  .floating-whatsapp-tooltip {
+    display: none;
+  }
+
+  .contact-form-card {
+    padding: 1.75rem 1.25rem;
+  }
+
+  .page-hero {
+    padding: 3.5rem 0;
+  }
+
+  .page-hero-title {
+    font-size: 2.1rem;
+  }
+}
+
+/* Small Smartphones (<= 480px) */
+@media (max-width: 480px) {
+  .section {
+    padding-top: 3.25rem;
+    padding-bottom: 3.25rem;
+  }
+
+  .section-title {
+    font-size: 1.65rem;
+  }
+
+  .hero-slider-container {
+    height: 500px;
+  }
+
+  .hero-title {
+    font-size: 1.75rem;
+  }
+
+  .timeline-horizontal {
+    padding-left: 0.5rem;
+  }
+
+  .timeline-horizontal::after {
+    left: 28px;
+  }
+
+  .timeline-step-badge {
+    width: 52px;
+    height: 52px;
+  }
+
+  .btn {
+    padding: 0.75rem 1.25rem;
+    font-size: 0.9rem;
+  }
+}

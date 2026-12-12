@@ -1,0 +1,7 @@
+/* Reset root styles for full-width responsive layout */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}

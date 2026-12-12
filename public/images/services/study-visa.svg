@@ -1,0 +1,107 @@
+<svg width="640" height="480" viewBox="0 0 640 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="studyGlow" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#1E3E7A" stop-opacity="0.7" />
+      <stop offset="60%" stop-color="#10234B" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#0B1B40" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE082" />
+      <stop offset="45%" stop-color="#E9AE18" />
+      <stop offset="100%" stop-color="#A87408" />
+    </linearGradient>
+    <linearGradient id="navyBookTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D3E82" />
+      <stop offset="100%" stop-color="#0E224E" />
+    </linearGradient>
+    <linearGradient id="creamBookTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#DDE6F5" />
+    </linearGradient>
+    <linearGradient id="capBoard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22458E" />
+      <stop offset="55%" stop-color="#122857" />
+      <stop offset="100%" stop-color="#091635" />
+    </linearGradient>
+    <radialGradient id="miniGlobe" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#3B6CC4" />
+      <stop offset="55%" stop-color="#14326E" />
+      <stop offset="100%" stop-color="#07122D" />
+    </radialGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#030816" flood-opacity="0.6" />
+    </filter>
+  </defs>
+
+  <ellipse cx="320" cy="240" rx="260" ry="200" fill="url(#studyGlow)" />
+  <ellipse cx="320" cy="378" rx="195" ry="26" fill="#040B1C" opacity="0.7" />
+
+  <!-- Subtle Orbital Ring -->
+  <ellipse cx="320" cy="240" rx="228" ry="86" transform="rotate(-14 320 240)" stroke="url(#goldGrad)" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.45" />
+
+  <!-- Stacked Isometric Hardcover Books -->
+  <g filter="url(#softShadow)">
+    <!-- Bottom Navy Book -->
+    <path d="M165 316L315 258L445 312L295 372L165 316Z" fill="url(#navyBookTop)" stroke="#2F59AC" stroke-width="1.2" />
+    <path d="M165 316L295 372V396L165 340V316Z" fill="#0A183A" />
+    <path d="M295 372L445 312V336L295 396V372Z" fill="#DCE5F4" />
+    <path d="M299 376L441 319V331L299 388V376Z" fill="#C4D1E8" />
+    <path d="M174 322L288 370" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round" />
+
+    <!-- Middle Gold-Spined Book -->
+    <path d="M185 278L325 224L435 272L295 328L185 278Z" fill="#17336D" stroke="url(#goldGrad)" stroke-width="1.2" />
+    <path d="M185 278L295 328V350L185 300V278Z" fill="url(#goldGrad)" />
+    <path d="M295 328L435 272V294L295 350V328Z" fill="#F3F6FC" />
+    <path d="M298 332L432 278V289L298 343V332Z" fill="#D2DDF0" />
+  </g>
+
+  <!-- 3D Graduation Cap on Top of Books -->
+  <g filter="url(#softShadow)" transform="translate(0, -14)">
+    <!-- Cap Crown -->
+    <path d="M242 225C242 212 364 212 364 225V260C364 272 242 272 242 260V225Z" fill="#0E214D" stroke="#2D55A4" stroke-width="1.2" />
+    <!-- Cap Mortarboard -->
+    <path d="M188 214L303 166L418 214L303 262L188 214Z" fill="url(#capBoard)" stroke="url(#goldGrad)" stroke-width="2" />
+    <!-- Specular Rim -->
+    <path d="M204 214L303 173L402 214" stroke="#6290EA" stroke-width="1.2" opacity="0.6" />
+    <!-- Golden Button & Tassel -->
+    <ellipse cx="303" cy="213" rx="9" ry="5" fill="url(#goldGrad)" />
+    <path d="M303 213C336 220 368 235 376 266" stroke="url(#goldGrad)" stroke-width="3.2" stroke-linecap="round" />
+    <path d="M376 266L369 294H383L376 266Z" fill="url(#goldGrad)" />
+  </g>
+
+  <!-- Rolled Diploma with Golden Ribbon -->
+  <g filter="url(#softShadow)" transform="rotate(-18 430 330)">
+    <rect x="366" y="314" width="128" height="30" rx="15" fill="url(#creamBookTop)" stroke="#CBD8EE" stroke-width="1.2" />
+    <ellipse cx="482" cy="329" rx="10" ry="15" fill="#B8C8E3" />
+    <ellipse cx="482" cy="329" rx="5" ry="8" fill="#6F86AE" />
+    <rect x="418" y="313" width="18" height="32" rx="3" fill="url(#goldGrad)" />
+    <path d="M424 344L415 362L426 355L433 364L431 344Z" fill="#D49512" />
+  </g>
+
+  <!-- Decorative Navy & Gold Passport -->
+  <g filter="url(#softShadow)" transform="rotate(-12 162 280)">
+    <rect x="108" y="218" width="94" height="128" rx="10" fill="#122859" stroke="url(#goldGrad)" stroke-width="2.2" />
+    <rect x="116" y="226" width="78" height="112" rx="6" stroke="url(#goldGrad)" stroke-width="0.9" stroke-opacity="0.55" />
+    <circle cx="155" cy="272" r="22" stroke="url(#goldGrad)" stroke-width="1.8" />
+    <ellipse cx="155" cy="272" rx="10" ry="22" stroke="url(#goldGrad)" stroke-width="1.2" />
+    <line x1="133" y1="272" x2="177" y2="272" stroke="url(#goldGrad)" stroke-width="1.2" />
+    <rect x="135" y="308" width="40" height="4" rx="2" fill="url(#goldGrad)" opacity="0.85" />
+    <rect x="143" y="318" width="24" height="3" rx="1.5" fill="url(#goldGrad)" opacity="0.55" />
+  </g>
+
+  <!-- Miniature 3D Globe -->
+  <g filter="url(#softShadow)">
+    <path d="M446 218C478 218 498 188 490 156" stroke="url(#goldGrad)" stroke-width="4" stroke-linecap="round" fill="none" />
+    <rect x="424" y="242" width="46" height="8" rx="4" fill="url(#goldGrad)" />
+    <rect x="443" y="218" width="8" height="26" fill="url(#goldGrad)" />
+    <circle cx="447" cy="172" r="42" fill="url(#miniGlobe)" stroke="url(#goldGrad)" stroke-width="1.8" />
+    <ellipse cx="447" cy="172" rx="20" ry="42" stroke="#E9AE18" stroke-width="1" stroke-opacity="0.45" />
+    <ellipse cx="447" cy="172" rx="42" ry="15" stroke="#E9AE18" stroke-width="1" stroke-opacity="0.45" />
+    <circle cx="432" cy="156" r="10" fill="#FFFFFF" opacity="0.16" />
+  </g>
+
+  <!-- Sparkle Accents -->
+  <circle cx="182" cy="136" r="4" fill="#F7C948" opacity="0.85" />
+  <circle cx="515" cy="118" r="3" fill="#F7C948" opacity="0.7" />
+  <circle cx="526" cy="264" r="4.5" fill="#F7C948" opacity="0.65" />
+</svg>

@@ -1,0 +1,19 @@
+<svg width="560" height="440" viewBox="0 0 560 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="phoneGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE082" />
+      <stop offset="50%" stop-color="#E9AE18" />
+      <stop offset="100%" stop-color="#B07908" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="280" cy="220" rx="210" ry="75" transform="rotate(-12 280 220)" stroke="url(#phoneGold)" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.6" />
+  <rect x="200" y="70" width="160" height="300" rx="28" fill="#0B1B40" stroke="url(#phoneGold)" stroke-width="4" />
+  <rect x="214" y="92" width="132" height="256" rx="18" fill="#10234B" />
+  <circle cx="280" cy="170" r="34" fill="url(#phoneGold)" opacity="0.22" />
+  <rect x="234" y="220" width="92" height="12" rx="6" fill="#E9AE18" />
+  <rect x="246" y="244" width="68" height="8" rx="4" fill="#93C5FD" opacity="0.65" />
+  <!-- Social Dots -->
+  <circle cx="132" cy="175" r="28" fill="#1877F2" />
+  <circle cx="426" cy="145" r="28" fill="#E4405F" />
+  <circle cx="418" cy="295" r="28" fill="#111827" stroke="#25F4EE" stroke-width="2.5" />
+</svg>

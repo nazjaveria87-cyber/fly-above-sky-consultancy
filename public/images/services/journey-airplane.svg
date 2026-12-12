@@ -1,0 +1,32 @@
+<svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="planeGold" x1="8" y1="36" x2="64" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D99A16" />
+      <stop offset="50%" stop-color="#F7C948" />
+      <stop offset="100%" stop-color="#E9AE18" />
+    </linearGradient>
+    <linearGradient id="planeWing" x1="20" y1="8" x2="42" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF4D2" />
+      <stop offset="50%" stop-color="#E9AE18" />
+      <stop offset="100%" stop-color="#B9820B" />
+    </linearGradient>
+    <filter id="planeGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#E9AE18" flood-opacity="0.45" />
+    </filter>
+  </defs>
+  <g filter="url(#planeGlow)">
+    <!-- Fuselage pointing right (+X axis for natural autoRotate) -->
+    <path d="M12 33.5C12 33.5 34 31.5 52 32.8C60.5 33.4 65 35.1 65 36C65 36.9 60.5 38.6 52 39.2C34 40.5 12 38.5 12 38.5L9 36L12 33.5Z" fill="url(#planeGold)" />
+    <!-- Main Swept Wings -->
+    <path d="M40 33.2L26 11.5C25.2 10.3 26.2 9 27.6 9.5L32.8 11.4L47.5 33.3L40 33.2Z" fill="url(#planeWing)" />
+    <path d="M40 38.8L26 60.5C25.2 61.7 26.2 63 27.6 62.5L32.8 60.6L47.5 38.7L40 38.8Z" fill="url(#planeWing)" />
+    <!-- Tail Stabilizers -->
+    <path d="M17.5 33.8L10.5 23.5C10 22.8 10.7 22 11.5 22.4L15 24.2L22.5 33.6L17.5 33.8Z" fill="url(#planeWing)" />
+    <path d="M17.5 38.2L10.5 48.5C10 49.2 10.7 50 11.5 49.6L15 47.8L22.5 38.4L17.5 38.2Z" fill="url(#planeWing)" />
+    <!-- Cockpit Accent -->
+    <path d="M55 34.4C58.2 34.8 60.4 35.4 61 36C60.4 36.6 58.2 37.2 55 37.6C56.2 36.7 56.2 35.3 55 34.4Z" fill="#0B1B40" />
+    <!-- Engine Nacelles -->
+    <rect x="33" y="21" width="7.5" height="3.2" rx="1.6" fill="#0B1B40" stroke="#F7C948" stroke-width="0.9" />
+    <rect x="33" y="47.8" width="7.5" height="3.2" rx="1.6" fill="#0B1B40" stroke="#F7C948" stroke-width="0.9" />
+  </g>
+</svg>

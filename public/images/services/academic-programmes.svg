@@ -1,0 +1,66 @@
+<svg width="640" height="520" viewBox="0 0 640 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="acadGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E9AE18" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#3B6CC4" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#F3F6FC" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="acadNavy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E418B" />
+      <stop offset="100%" stop-color="#0B1B40" />
+    </linearGradient>
+    <linearGradient id="acadGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE082" />
+      <stop offset="50%" stop-color="#E9AE18" />
+      <stop offset="100%" stop-color="#B07908" />
+    </linearGradient>
+    <filter id="acadShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#0B1B40" flood-opacity="0.18" />
+    </filter>
+  </defs>
+
+  <ellipse cx="320" cy="260" rx="260" ry="210" fill="url(#acadGlow)" />
+  <ellipse cx="320" cy="422" rx="200" ry="26" fill="#0B1B40" opacity="0.1" />
+
+  <!-- Decorative Orbital Ring -->
+  <ellipse cx="320" cy="260" rx="225" ry="92" transform="rotate(-12 320 260)" stroke="url(#acadGold)" stroke-width="2" stroke-dasharray="7 8" opacity="0.55" />
+
+  <!-- Open Scholarly Hardcover Book -->
+  <g filter="url(#acadShadow)">
+    <!-- Cover Base -->
+    <path d="M126 312L320 388L514 312L492 346L320 412L148 346L126 312Z" fill="url(#acadNavy)" />
+    <!-- Left Page Stack -->
+    <path d="M144 298C204 268 276 286 320 330V386C266 346 202 332 144 342V298Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+    <!-- Right Page Stack -->
+    <path d="M496 298C436 268 364 286 320 330V386C374 346 438 332 496 342V298Z" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+    <!-- Page Text Lines -->
+    <path d="M174 306C218 292 264 304 294 328" stroke="#CBD5E1" stroke-width="4" stroke-linecap="round" />
+    <path d="M174 322C218 308 264 320 294 344" stroke="#E2E8F0" stroke-width="4" stroke-linecap="round" />
+    <path d="M466 306C422 292 376 304 346 328" stroke="#CBD5E1" stroke-width="4" stroke-linecap="round" />
+    <path d="M466 322C422 308 376 320 346 344" stroke="#E9AE18" stroke-width="4" stroke-linecap="round" opacity="0.7" />
+    <!-- Golden Bookmark Ribbon -->
+    <path d="M312 386L320 426L330 412L338 426L328 384Z" fill="url(#acadGold)" />
+  </g>
+
+  <!-- Floating 3D Graduation Cap -->
+  <g filter="url(#acadShadow)">
+    <path d="M242 186C242 170 398 170 398 186V228C398 242 242 242 242 228V186Z" fill="#0E224E" stroke="#3B6CC4" stroke-width="1.5" />
+    <path d="M172 172L320 112L468 172L320 232L172 172Z" fill="url(#acadNavy)" stroke="url(#acadGold)" stroke-width="2.5" />
+    <path d="M196 172L320 122L444 172" stroke="#6290EA" stroke-width="1.5" opacity="0.55" />
+    <ellipse cx="320" cy="171" rx="11" ry="6" fill="url(#acadGold)" />
+    <path d="M320 171C366 178 408 198 418 238" stroke="url(#acadGold)" stroke-width="4" stroke-linecap="round" />
+    <path d="M418 238L409 272H427L418 238Z" fill="url(#acadGold)" />
+  </g>
+
+  <!-- Floating Rolled Diploma -->
+  <g filter="url(#acadShadow)" transform="rotate(-14 480 235)">
+    <rect x="424" y="218" width="120" height="32" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+    <ellipse cx="534" cy="234" rx="10" ry="16" fill="#CBD5E1" />
+    <rect x="472" y="217" width="18" height="34" rx="3" fill="url(#acadGold)" />
+  </g>
+
+  <!-- Floating Gold Sparkles -->
+  <path d="M148 168L154 182L168 188L154 194L148 208L142 194L128 188L142 182L148 168Z" fill="url(#acadGold)" />
+  <circle cx="496" cy="134" r="6" fill="#E9AE18" opacity="0.8" />
+  <circle cx="176" cy="250" r="4" fill="#0B1B40" opacity="0.3" />
+</svg>

@@ -1,0 +1,75 @@
+<svg width="640" height="480" viewBox="0 0 640 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="embGlow" cx="50%" cy="52%" r="50%">
+      <stop offset="0%" stop-color="#E9AE18" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="embNavy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A3A7E" />
+      <stop offset="100%" stop-color="#0B1B40" />
+    </linearGradient>
+    <linearGradient id="embGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE082" />
+      <stop offset="50%" stop-color="#E9AE18" />
+      <stop offset="100%" stop-color="#B07908" />
+    </linearGradient>
+    <filter id="embShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0B1B40" flood-opacity="0.16" />
+    </filter>
+  </defs>
+
+  <ellipse cx="320" cy="245" rx="250" ry="180" fill="url(#embGlow)" />
+  <ellipse cx="320" cy="392" rx="220" ry="22" fill="#0B1B40" opacity="0.08" />
+
+  <!-- Classical Embassy Building -->
+  <g filter="url(#embShadow)">
+    <!-- Steps -->
+    <rect x="136" y="346" width="236" height="14" rx="4" fill="#CBD5E1" />
+    <rect x="122" y="360" width="264" height="16" rx="5" fill="#94A3B8" />
+    <!-- Facade Body -->
+    <rect x="150" y="196" width="208" height="150" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2" />
+    <!-- Pediment Roof -->
+    <path d="M132 196L254 128L376 196H132Z" fill="url(#embNavy)" stroke="url(#embGold)" stroke-width="2.5" />
+    <circle cx="254" cy="170" r="11" fill="url(#embGold)" />
+    <!-- Flagpole & Flag -->
+    <rect x="252" y="92" width="4" height="36" fill="#0B1B40" />
+    <path d="M256 94H292L284 106L292 118H256V94Z" fill="url(#embGold)" />
+    <!-- Columns -->
+    <rect x="168" y="210" width="20" height="136" rx="3" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+    <rect x="208" y="210" width="20" height="136" rx="3" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+    <rect x="280" y="210" width="20" height="136" rx="3" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+    <rect x="320" y="210" width="20" height="136" rx="3" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+    <!-- Grand Entrance Arch -->
+    <path d="M236 346V276C236 266.059 244.059 258 254 258C263.941 258 272 266.059 272 276V346H236Z" fill="url(#embNavy)" />
+  </g>
+
+  <!-- Modern Appointment Calendar -->
+  <g filter="url(#embShadow)">
+    <rect x="348" y="182" width="166" height="164" rx="18" fill="#FFFFFF" stroke="#0B1B40" stroke-width="2.5" />
+    <rect x="348" y="182" width="166" height="44" rx="18" fill="url(#embNavy)" />
+    <rect x="348" y="208" width="166" height="18" fill="url(#embNavy)" />
+    <!-- Calendar Rings -->
+    <rect x="382" y="168" width="12" height="26" rx="6" fill="url(#embGold)" />
+    <rect x="468" y="168" width="12" height="26" rx="6" fill="url(#embGold)" />
+    <!-- Calendar Grid Dots -->
+    <rect x="372" y="246" width="22" height="18" rx="5" fill="#E2E8F0" />
+    <rect x="404" y="246" width="22" height="18" rx="5" fill="#E2E8F0" />
+    <rect x="436" y="246" width="22" height="18" rx="5" fill="#E2E8F0" />
+    <rect x="468" y="246" width="22" height="18" rx="5" fill="#E2E8F0" />
+    <rect x="372" y="274" width="22" height="18" rx="5" fill="#E2E8F0" />
+    <!-- Golden Highlighted Appointment Slot -->
+    <rect x="404" y="274" width="22" height="18" rx="5" fill="url(#embGold)" />
+    <rect x="436" y="274" width="22" height="18" rx="5" fill="#E2E8F0" />
+    <rect x="468" y="274" width="22" height="18" rx="5" fill="#E2E8F0" />
+    <rect x="372" y="302" width="22" height="18" rx="5" fill="#E2E8F0" />
+    <rect x="404" y="302" width="22" height="18" rx="5" fill="#E2E8F0" />
+    <rect x="436" y="302" width="22" height="18" rx="5" fill="#E2E8F0" />
+  </g>
+
+  <!-- Floating Notification Bell Badge -->
+  <g filter="url(#embShadow)">
+    <circle cx="496" cy="176" r="30" fill="url(#embGold)" stroke="#FFFFFF" stroke-width="3" />
+    <path d="M496 161C489.925 161 485 165.925 485 172V181L481 186H511L507 181V172C507 165.925 502.075 161 496 161Z" fill="#0B1B40" />
+    <circle cx="496" cy="190" r="3.2" fill="#0B1B40" />
+  </g>
+</svg>

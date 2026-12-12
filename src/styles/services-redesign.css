@@ -1,0 +1,1619 @@
+/* ==========================================================================
+   Fly Above Sky Consultancy — Redesigned Services Page Styles
+   ========================================================================== */
+
+.services-page-root {
+  --svc-navy-deep: #0B1B40;
+  --svc-navy-royal: #10234B;
+  --svc-navy-soft: #162E63;
+  --svc-gold: #E9AE18;
+  --svc-gold-bright: #F7C948;
+  --svc-ice: #F3F6FC;
+  --svc-white: #FFFFFF;
+  --svc-muted: #64748B;
+  --svc-ivory: #FDF9EE;
+  --svc-border: #DDE5F3;
+  background-color: var(--svc-white);
+  overflow-x: clip;
+}
+
+.text-gold-accent {
+  color: var(--svc-gold);
+}
+
+/* Shared Section Typography */
+.services-eyebrow-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.95rem;
+  border-radius: 9999px;
+  background-color: rgba(233, 174, 24, 0.12);
+  border: 1px solid rgba(233, 174, 24, 0.35);
+  color: #B47E04;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 1.1rem;
+}
+
+.services-eyebrow-dark {
+  background-color: rgba(233, 174, 24, 0.14);
+  border-color: rgba(233, 174, 24, 0.45);
+  color: var(--svc-gold);
+}
+
+.services-section-heading {
+  font-size: clamp(2rem, 3.6vw, 2.85rem);
+  font-weight: 800;
+  color: var(--svc-navy-deep);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  margin-bottom: 1rem;
+}
+
+.services-section-subtext {
+  font-size: 1.075rem;
+  color: var(--svc-muted);
+  line-height: 1.7;
+  max-width: 640px;
+}
+
+/* --------------------------------------------------------------------------
+   SECTION 01: CINEMATIC 3D HERO
+   -------------------------------------------------------------------------- */
+.services-hero-section {
+  position: relative;
+  background: radial-gradient(circle at 75% 35%, #16326B 0%, #10234B 42%, #0B1B40 100%);
+  color: var(--svc-white);
+  padding: 5.5rem 0 6.5rem;
+  min-height: min(860px, 92vh);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.services-hero-ambient {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.services-hero-glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+}
+
+.services-hero-glow-gold {
+  width: 460px;
+  height: 460px;
+  top: -120px;
+  right: 8%;
+  background: radial-gradient(circle, rgba(233, 174, 24, 0.22) 0%, rgba(233, 174, 24, 0) 70%);
+}
+
+.services-hero-glow-navy {
+  width: 540px;
+  height: 540px;
+  bottom: -180px;
+  left: -120px;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.16) 0%, rgba(11, 27, 64, 0) 70%);
+}
+
+.services-hero-grid-pattern {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.65) 0%, transparent 78%);
+}
+
+.services-hero-container {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.services-hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.42rem 1rem;
+  border-radius: 9999px;
+  background-color: rgba(233, 174, 24, 0.14);
+  border: 1px solid rgba(233, 174, 24, 0.45);
+  color: var(--svc-gold);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+.services-hero-title {
+  font-size: clamp(2.65rem, 5.2vw, 4.4rem);
+  font-weight: 900;
+  line-height: 1.06;
+  letter-spacing: -0.03em;
+  color: var(--svc-white);
+  margin-bottom: 1.25rem;
+}
+
+.services-hero-title-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.26em;
+}
+
+.hero-word-reveal {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+.hero-word-reveal.is-gold-word {
+  color: var(--svc-gold);
+}
+
+.services-hero-supporting {
+  font-size: clamp(1.15rem, 2vw, 1.4rem);
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.94);
+  margin-bottom: 1rem;
+  letter-spacing: -0.01em;
+}
+
+.services-hero-description {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: rgba(243, 246, 252, 0.78);
+  max-width: 540px;
+  margin-bottom: 2.25rem;
+}
+
+.services-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+}
+
+.services-hero-btn-primary {
+  background: linear-gradient(135deg, #E9AE18 0%, #F7C948 100%);
+  color: var(--svc-navy-deep);
+  font-weight: 800;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 12px 28px rgba(233, 174, 24, 0.3);
+}
+
+.services-hero-btn-primary:hover {
+  color: var(--svc-navy-deep);
+  box-shadow: 0 16px 34px rgba(233, 174, 24, 0.42);
+}
+
+/* Hero Visual Composition */
+.services-hero-visual-col {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.services-hero-globe-stage {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  will-change: transform;
+}
+
+.services-hero-globe-wrap {
+  width: 86%;
+  height: 86%;
+  position: relative;
+  z-index: 2;
+}
+
+.services-globe-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.services-hero-orbit-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.hero-float-object {
+  position: absolute;
+  z-index: 4;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.hero-float-airplane {
+  top: 6%;
+  right: 2%;
+  width: 155px;
+  animation: svcFloatSlow 6s ease-in-out infinite;
+}
+
+.hero-float-cap {
+  bottom: 14%;
+  left: -4%;
+  animation: svcFloatSlow 7s ease-in-out 0.6s infinite;
+}
+
+.hero-float-passport {
+  top: 14%;
+  left: -2%;
+  animation: svcFloatSlow 6.5s ease-in-out 1.2s infinite;
+}
+
+.hero-float-compass {
+  bottom: 6%;
+  right: 4%;
+  animation: svcFloatSlow 5.8s ease-in-out 0.3s infinite;
+}
+
+.hero-float-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.75rem 0.95rem;
+  border-radius: 16px;
+  background: rgba(16, 35, 75, 0.78);
+  border: 1px solid rgba(233, 174, 24, 0.38);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 14px 32px rgba(4, 11, 31, 0.45);
+  color: var(--svc-white);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.hero-float-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 0.95rem;
+  border-radius: 9999px;
+  background: rgba(16, 35, 75, 0.85);
+  border: 1px solid rgba(233, 174, 24, 0.42);
+  backdrop-filter: blur(10px);
+  color: var(--svc-white);
+  font-size: 0.78rem;
+  font-weight: 700;
+  box-shadow: 0 10px 24px rgba(4, 11, 31, 0.4);
+}
+
+/* Scroll Indicator */
+.services-hero-scroll-indicator {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  color: rgba(243, 246, 252, 0.7);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition: color 0.25s ease;
+}
+
+.services-hero-scroll-indicator:hover {
+  color: var(--svc-gold);
+}
+
+.scroll-indicator-mouse {
+  width: 24px;
+  height: 38px;
+  border-radius: 9999px;
+  border: 2px solid rgba(233, 174, 24, 0.65);
+  display: flex;
+  justify-content: center;
+  padding-top: 6px;
+}
+
+.scroll-indicator-wheel {
+  width: 4px;
+  height: 8px;
+  border-radius: 2px;
+  background-color: var(--svc-gold);
+  animation: scrollWheel 1.8s ease-in-out infinite;
+}
+
+@keyframes scrollWheel {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  75% {
+    transform: translateY(10px);
+    opacity: 0.15;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+}
+
+@keyframes svcFloatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   SECTION 02: INTERACTIVE 3D SERVICES BENTO GRID
+   -------------------------------------------------------------------------- */
+.services-bento-section {
+  padding: 6rem 0;
+  background: linear-gradient(180deg, #F3F6FC 0%, #FFFFFF 38%, #F3F6FC 100%);
+  position: relative;
+}
+
+.bento-section-header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 3.75rem;
+}
+
+.bento-section-header .services-section-subtext {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.services-bento-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.bento-card-featured {
+  grid-column: span 7;
+}
+
+.bento-card-medium {
+  grid-column: span 5;
+}
+
+.bento-card-wide {
+  grid-column: span 7;
+}
+
+.bento-card-compact {
+  grid-column: span 4;
+}
+
+.bento-card-banner {
+  grid-column: span 12;
+}
+
+.bento-service-card {
+  position: relative;
+  border-radius: 24px;
+  border: 1px solid var(--svc-border);
+  overflow: hidden;
+  transition:
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+  will-change: transform;
+  display: flex;
+}
+
+.bento-service-card:hover {
+  border-color: rgba(233, 174, 24, 0.85);
+  box-shadow: 0 22px 46px rgba(11, 27, 64, 0.13);
+}
+
+.bento-card-glow {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  background: radial-gradient(circle at 80% 20%, rgba(233, 174, 24, 0.16), transparent 60%);
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+}
+
+.bento-service-card:hover .bento-card-glow {
+  opacity: 1;
+}
+
+/* Bento Card Themes */
+.bento-theme-navy {
+  background: linear-gradient(145deg, #0B1B40 0%, #10234B 100%);
+  border-color: rgba(233, 174, 24, 0.25);
+  color: var(--svc-white);
+}
+
+.bento-theme-navy:hover {
+  box-shadow: 0 24px 50px rgba(11, 27, 64, 0.34);
+}
+
+.bento-theme-white {
+  background-color: var(--svc-white);
+  color: var(--svc-navy-deep);
+  box-shadow: 0 6px 24px rgba(11, 27, 64, 0.04);
+}
+
+.bento-theme-ice {
+  background-color: var(--svc-ice);
+  color: var(--svc-navy-deep);
+}
+
+.bento-theme-gold {
+  background: linear-gradient(145deg, #FDF9EE 0%, #FAF0D4 100%);
+  border-color: rgba(233, 174, 24, 0.32);
+  color: var(--svc-navy-deep);
+}
+
+.bento-theme-banner {
+  background: linear-gradient(135deg, #FFFFFF 0%, #F3F6FC 100%);
+  border-color: rgba(233, 174, 24, 0.35);
+  color: var(--svc-navy-deep);
+  box-shadow: 0 8px 28px rgba(11, 27, 64, 0.05);
+}
+
+.bento-card-inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.bento-card-featured .bento-card-inner,
+.bento-card-wide .bento-card-inner {
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 1.5rem;
+}
+
+.bento-card-inner-banner {
+  grid-template-columns: 1.25fr 0.75fr;
+  padding: 2.25rem 2.75rem;
+  gap: 2.5rem;
+}
+
+.bento-card-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-between;
+}
+
+.bento-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.1rem;
+  flex-wrap: wrap;
+}
+
+.bento-service-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background-color: rgba(11, 27, 64, 0.08);
+  color: var(--svc-navy-deep);
+  font-size: 0.82rem;
+  font-weight: 800;
+  border: 1px solid rgba(11, 27, 64, 0.12);
+}
+
+.bento-theme-navy .bento-service-number {
+  background-color: rgba(233, 174, 24, 0.18);
+  color: var(--svc-gold);
+  border-color: rgba(233, 174, 24, 0.35);
+}
+
+.bento-service-category {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: #B47E04;
+}
+
+.bento-theme-navy .bento-service-category {
+  color: var(--svc-gold);
+}
+
+.bento-service-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.25;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.02em;
+}
+
+.bento-card-featured .bento-service-title {
+  font-size: 1.85rem;
+}
+
+.bento-service-desc {
+  font-size: 0.96rem;
+  line-height: 1.68;
+  color: var(--svc-muted);
+  margin-bottom: 1.5rem;
+}
+
+.bento-theme-navy .bento-service-desc {
+  color: rgba(243, 246, 252, 0.78);
+}
+
+.bento-card-footer {
+  margin-top: auto;
+}
+
+.bento-explore-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.65rem 1.15rem;
+  min-height: 44px;
+  border-radius: 12px;
+  background-color: var(--svc-navy-deep);
+  color: var(--svc-white);
+  font-size: 0.88rem;
+  font-weight: 700;
+  transition: all 0.25s ease;
+  border: 1px solid transparent;
+}
+
+.bento-theme-navy .bento-explore-btn {
+  background-color: var(--svc-gold);
+  color: var(--svc-navy-deep);
+}
+
+.bento-explore-btn:hover {
+  background-color: var(--svc-gold);
+  color: var(--svc-navy-deep);
+  box-shadow: 0 8px 20px rgba(233, 174, 24, 0.3);
+}
+
+.bento-theme-navy .bento-explore-btn:hover {
+  background-color: var(--svc-white);
+  color: var(--svc-navy-deep);
+}
+
+.bento-explore-btn:focus-visible {
+  outline: 3px solid var(--svc-gold);
+  outline-offset: 2px;
+}
+
+.bento-explore-arrow {
+  display: inline-flex;
+  transition: transform 0.28s ease;
+}
+
+.bento-service-card:hover .bento-explore-arrow,
+.bento-explore-btn:hover .bento-explore-arrow {
+  transform: translateX(4px);
+}
+
+/* Bento Card 3D Visuals */
+.bento-card-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bento-visual-float {
+  width: 100%;
+  max-width: 260px;
+  animation: svcFloatSlow 6.5s ease-in-out infinite;
+}
+
+.bento-card-compact .bento-visual-float {
+  max-width: 210px;
+}
+
+.bento-card-inner-banner .bento-visual-float {
+  max-width: 290px;
+}
+
+.bento-visual-img {
+  width: 100%;
+  height: auto;
+  max-height: 220px;
+  object-fit: contain;
+  border-radius: 16px;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.bento-theme-white .bento-visual-img,
+.bento-theme-ice .bento-visual-img,
+.bento-theme-banner .bento-visual-img {
+  mix-blend-mode: multiply;
+}
+
+.bento-service-card:hover .bento-visual-img {
+  transform: translateY(-6px) scale(1.045);
+}
+
+/* --------------------------------------------------------------------------
+   SECTION 03: INTERACTIVE SERVICE DETAILS MODAL
+   -------------------------------------------------------------------------- */
+.service-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 2500;
+  background-color: rgba(7, 17, 42, 0.72);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  opacity: 0;
+  transition: opacity 0.22s ease;
+}
+
+.service-modal-backdrop.is-open {
+  opacity: 1;
+}
+
+.service-modal-panel {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background-color: var(--svc-white);
+  border-radius: 26px;
+  border: 1px solid rgba(233, 174, 24, 0.35);
+  box-shadow: 0 32px 70px rgba(4, 11, 31, 0.45);
+  transform: translateY(20px) scale(0.96);
+  opacity: 0;
+  transition:
+    transform 0.26s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.22s ease;
+}
+
+.service-modal-panel.is-open {
+  transform: translateY(0) scale(1);
+  opacity: 1;
+}
+
+.service-modal-close {
+  position: absolute;
+  top: 1.15rem;
+  right: 1.15rem;
+  z-index: 10;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: var(--svc-ice);
+  color: var(--svc-navy-deep);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--svc-border);
+  transition: all 0.2s ease;
+}
+
+.service-modal-close:hover {
+  background-color: var(--svc-navy-deep);
+  color: var(--svc-gold);
+  border-color: var(--svc-navy-deep);
+}
+
+.service-modal-close:focus-visible {
+  outline: 3px solid var(--svc-gold);
+  outline-offset: 2px;
+}
+
+.service-modal-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+}
+
+.service-modal-visual-pane {
+  background: linear-gradient(160deg, #F3F6FC 0%, #E7EEF9 100%);
+  padding: 2.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.service-modal-visual-pane.is-dark {
+  background: linear-gradient(160deg, #0B1B40 0%, #10234B 100%);
+  color: var(--svc-white);
+}
+
+.service-modal-badge-row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.service-modal-num {
+  padding: 0.3rem 0.65rem;
+  border-radius: 8px;
+  background-color: var(--svc-gold);
+  color: var(--svc-navy-deep);
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.service-modal-cat {
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: #B47E04;
+}
+
+.service-modal-visual-pane.is-dark .service-modal-cat {
+  color: var(--svc-gold);
+}
+
+.service-modal-img-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 0;
+}
+
+.service-modal-img {
+  width: 100%;
+  max-width: 260px;
+  max-height: 230px;
+  object-fit: contain;
+  border-radius: 14px;
+}
+
+.service-modal-visual-pane:not(.is-dark) .service-modal-img {
+  mix-blend-mode: multiply;
+}
+
+.service-modal-direct-line {
+  padding: 0.9rem 1.1rem;
+  border-radius: 14px;
+  background-color: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(11, 27, 64, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  font-size: 0.8rem;
+  color: var(--svc-muted);
+}
+
+.service-modal-direct-line strong {
+  color: var(--svc-navy-deep);
+  font-size: 0.95rem;
+}
+
+.service-modal-visual-pane.is-dark .service-modal-direct-line {
+  background-color: rgba(255, 255, 255, 0.08);
+  border-color: rgba(233, 174, 24, 0.25);
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.service-modal-visual-pane.is-dark .service-modal-direct-line strong {
+  color: var(--svc-gold);
+}
+
+.service-modal-content-pane {
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.service-modal-title {
+  font-size: 1.95rem;
+  font-weight: 800;
+  color: var(--svc-navy-deep);
+  margin-bottom: 0.75rem;
+  padding-right: 2.5rem;
+  letter-spacing: -0.02em;
+}
+
+.service-modal-intro {
+  font-size: 1rem;
+  line-height: 1.68;
+  color: var(--svc-muted);
+  margin-bottom: 1.75rem;
+}
+
+.service-modal-coverage {
+  background-color: var(--svc-ice);
+  border-radius: 18px;
+  padding: 1.35rem 1.5rem;
+  border: 1px solid var(--svc-border);
+  margin-bottom: 1.85rem;
+}
+
+.service-modal-coverage-title {
+  font-size: 0.84rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--svc-navy-deep);
+  margin-bottom: 0.95rem;
+}
+
+.service-modal-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.72rem;
+}
+
+.service-modal-list-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: 0.95rem;
+  color: var(--svc-navy-deep);
+  font-weight: 500;
+}
+
+.service-modal-check {
+  color: var(--svc-gold);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.service-modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+
+.service-modal-btn {
+  flex: 1 1 190px;
+}
+
+/* --------------------------------------------------------------------------
+   SECTION 04: ANIMATED AIRPLANE JOURNEY ROADMAP
+   -------------------------------------------------------------------------- */
+.services-roadmap-section {
+  position: relative;
+  background: linear-gradient(180deg, #0B1B40 0%, #10234B 52%, #0B1B40 100%);
+  color: var(--svc-white);
+  padding: 6.5rem 0 7rem;
+  overflow: hidden;
+}
+
+.roadmap-bg-decor {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.roadmap-radial-glow {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  filter: blur(110px);
+}
+
+.roadmap-radial-top {
+  top: -180px;
+  left: 12%;
+  background: radial-gradient(circle, rgba(233, 174, 24, 0.14), transparent 70%);
+}
+
+.roadmap-radial-bottom {
+  bottom: -200px;
+  right: 8%;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.15), transparent 70%);
+}
+
+.roadmap-star {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background-color: var(--svc-gold-bright);
+  opacity: 0.45;
+}
+
+.roadmap-star-1 { top: 12%; left: 9%; }
+.roadmap-star-2 { top: 24%; right: 11%; width: 5px; height: 5px; }
+.roadmap-star-3 { top: 48%; left: 6%; }
+.roadmap-star-4 { top: 61%; right: 7%; }
+.roadmap-star-5 { top: 82%; left: 14%; width: 5px; height: 5px; }
+.roadmap-star-6 { top: 89%; right: 16%; }
+
+.roadmap-container {
+  position: relative;
+  z-index: 2;
+}
+
+.roadmap-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 4rem;
+}
+
+.roadmap-heading {
+  font-size: clamp(2.15rem, 4vw, 3.1rem);
+  font-weight: 900;
+  color: var(--svc-white);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  margin-bottom: 1rem;
+}
+
+.roadmap-subtext {
+  font-size: 1.1rem;
+  color: rgba(243, 246, 252, 0.8);
+  line-height: 1.65;
+}
+
+/* Desktop Track */
+.roadmap-desktop-track {
+  position: relative;
+  height: 1360px;
+  width: 100%;
+}
+
+.roadmap-svg-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.roadmap-step-row {
+  position: absolute;
+  left: 0;
+  right: 0;
+  transform: translateY(-50%);
+  pointer-events: none;
+  z-index: 3;
+}
+
+.roadmap-step-card {
+  width: 36%;
+  pointer-events: auto;
+  background: rgba(16, 35, 75, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 22px;
+  padding: 1.85rem 2rem;
+  backdrop-filter: blur(12px);
+  transition:
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.45s ease,
+    box-shadow 0.45s ease,
+    opacity 0.45s ease;
+  opacity: 0.74;
+}
+
+.roadmap-side-left .roadmap-step-card {
+  margin-right: auto;
+}
+
+.roadmap-side-right .roadmap-step-card {
+  margin-left: auto;
+}
+
+.roadmap-step-row.is-reached .roadmap-step-card,
+.roadmap-mobile-item.is-reached .roadmap-step-card {
+  opacity: 1;
+  border-color: rgba(233, 174, 24, 0.45);
+}
+
+.roadmap-step-row.is-active .roadmap-step-card,
+.roadmap-mobile-item.is-active .roadmap-step-card {
+  border-color: var(--svc-gold);
+  box-shadow: 0 20px 44px rgba(4, 11, 31, 0.5), 0 0 28px rgba(233, 174, 24, 0.22);
+  transform: translateY(-4px);
+}
+
+.roadmap-step-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+}
+
+.roadmap-step-phase {
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--svc-gold);
+}
+
+.roadmap-step-icon-box {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background-color: rgba(233, 174, 24, 0.14);
+  border: 1px solid rgba(233, 174, 24, 0.32);
+  color: var(--svc-gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform 0.35s ease, background-color 0.35s ease, color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.roadmap-step-icon-box svg {
+  width: 20px;
+  height: 20px;
+  stroke: currentColor;
+  flex-shrink: 0;
+}
+
+.roadmap-step-row.is-active .roadmap-step-icon-box,
+.roadmap-mobile-item.is-active .roadmap-step-icon-box {
+  transform: scale(1.12);
+  background: linear-gradient(135deg, #E9AE18 0%, #F7C948 100%);
+  border-color: #FFE082;
+  color: #0B1B40;
+  box-shadow: 0 0 20px rgba(233, 174, 24, 0.45);
+}
+
+.roadmap-step-row.is-active .roadmap-step-icon-box svg,
+.roadmap-mobile-item.is-active .roadmap-step-icon-box svg {
+  stroke: #0B1B40;
+  color: #0B1B40;
+}
+
+.roadmap-step-title {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: var(--svc-white);
+  margin-bottom: 0.55rem;
+  line-height: 1.25;
+}
+
+.roadmap-step-desc {
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: rgba(243, 246, 252, 0.8);
+}
+
+/* Connector Stem & Numbered Node Marker */
+.roadmap-connector-line {
+  position: absolute;
+  top: 50%;
+  height: 2px;
+  transform: translateY(-50%);
+  background: linear-gradient(90deg, rgba(233, 174, 24, 0.15), rgba(233, 174, 24, 0.55));
+  pointer-events: none;
+  z-index: 1;
+}
+
+.roadmap-connector-left {
+  width: 8.5%;
+  transform: translate(-100%, -50%);
+}
+
+.roadmap-connector-right {
+  width: 8.5%;
+  transform: translate(0, -50%);
+}
+
+.roadmap-node-marker {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: var(--svc-navy-deep);
+  border: 3px solid rgba(233, 174, 24, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 4;
+  transition: all 0.4s ease;
+  box-shadow: 0 10px 24px rgba(4, 11, 31, 0.55);
+}
+
+.roadmap-step-row.is-reached .roadmap-node-marker {
+  border-color: var(--svc-gold);
+  background: var(--svc-navy-royal);
+}
+
+.roadmap-step-row.is-active .roadmap-node-marker {
+  border-color: var(--svc-gold-bright);
+  box-shadow: 0 0 0 8px rgba(233, 174, 24, 0.18), 0 0 28px rgba(233, 174, 24, 0.55);
+  transform: translate(-50%, -50%) scale(1.08);
+}
+
+.roadmap-node-num {
+  font-size: 1.15rem;
+  font-weight: 900;
+  color: var(--svc-white);
+  letter-spacing: 0.04em;
+}
+
+.roadmap-step-row.is-reached .roadmap-node-num {
+  color: var(--svc-gold);
+}
+
+/* Mobile Compact Roadmap */
+.roadmap-mobile-track {
+  display: none;
+  position: relative;
+}
+
+.roadmap-mobile-svg {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 72px;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.roadmap-mobile-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+  padding-left: 78px;
+  position: relative;
+  z-index: 3;
+}
+
+.roadmap-mobile-item {
+  position: relative;
+}
+
+.roadmap-mobile-marker {
+  position: absolute;
+  left: -60px;
+  top: 1.65rem;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--svc-navy-deep);
+  border: 2.5px solid rgba(233, 174, 24, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.82rem;
+  font-weight: 900;
+  color: var(--svc-white);
+  transition: all 0.35s ease;
+}
+
+.roadmap-mobile-item.is-reached .roadmap-mobile-marker {
+  border-color: var(--svc-gold);
+  color: var(--svc-gold);
+}
+
+.roadmap-mobile-item.is-active .roadmap-mobile-marker {
+  box-shadow: 0 0 18px rgba(233, 174, 24, 0.65);
+  transform: scale(1.1);
+}
+
+.roadmap-mobile-card {
+  width: 100%;
+  padding: 1.4rem 1.35rem;
+}
+
+/* --------------------------------------------------------------------------
+   SECTION 05: AVAILABLE ACADEMIC PROGRAMMES
+   -------------------------------------------------------------------------- */
+.services-academic-section {
+  padding: 6.5rem 0;
+  background: linear-gradient(180deg, #FFFFFF 0%, #F3F6FC 100%);
+}
+
+.acad-layout {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.acad-visual-card {
+  position: relative;
+  border-radius: 28px;
+  background: linear-gradient(145deg, #F3F6FC 0%, #E7EEF9 100%);
+  border: 1px solid var(--svc-border);
+  padding: 2.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 18px 44px rgba(11, 27, 64, 0.06);
+}
+
+.acad-visual-float {
+  width: 100%;
+  max-width: 410px;
+  animation: svcFloatSlow 7s ease-in-out infinite;
+}
+
+.acad-visual-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.acad-floating-badge {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.05rem;
+  border-radius: 14px;
+  background-color: var(--svc-navy-deep);
+  color: var(--svc-white);
+  font-size: 0.82rem;
+  font-weight: 700;
+  border: 1px solid rgba(233, 174, 24, 0.45);
+  box-shadow: 0 12px 26px rgba(11, 27, 64, 0.22);
+}
+
+.acad-header {
+  margin-bottom: 2.25rem;
+}
+
+.acad-programmes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+  gap: 1rem;
+}
+
+.acad-programme-card {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 1.1rem 1.15rem;
+  border-radius: 18px;
+  background-color: var(--svc-white);
+  border: 1px solid var(--svc-border);
+  box-shadow: 0 6px 18px rgba(11, 27, 64, 0.04);
+  transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.acad-programme-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--svc-gold);
+  box-shadow: 0 14px 30px rgba(11, 27, 64, 0.1);
+}
+
+.acad-programme-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background-color: var(--svc-ice);
+  color: var(--svc-navy-deep);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.28s ease;
+}
+
+.acad-programme-card:hover .acad-programme-icon {
+  background-color: var(--svc-navy-deep);
+  color: var(--svc-gold);
+}
+
+.acad-programme-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--svc-navy-deep);
+  line-height: 1.2;
+}
+
+.acad-programme-tag {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--svc-muted);
+  margin-top: 0.18rem;
+}
+
+/* --------------------------------------------------------------------------
+   SECTION 06: PREMIUM FINAL CONSULTATION CTA
+   -------------------------------------------------------------------------- */
+.services-cta-section {
+  position: relative;
+  background: radial-gradient(circle at 80% 60%, #152E64 0%, #10234B 48%, #0B1B40 100%);
+  color: var(--svc-white);
+  padding: 6.5rem 0;
+  overflow: hidden;
+}
+
+.services-cta-visual-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.services-cta-glow {
+  position: absolute;
+  width: 520px;
+  height: 520px;
+  right: -80px;
+  bottom: -160px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(233, 174, 24, 0.22), transparent 70%);
+  filter: blur(60px);
+}
+
+.services-cta-orbit-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.cta-animated-route {
+  animation: ctaDashMove 24s linear infinite;
+}
+
+@keyframes ctaDashMove {
+  from {
+    stroke-dashoffset: 0;
+  }
+  to {
+    stroke-dashoffset: -360;
+  }
+}
+
+.services-cta-globe-partial {
+  position: absolute;
+  right: -110px;
+  bottom: -175px;
+  width: 480px;
+  height: 480px;
+  opacity: 0.85;
+}
+
+.services-cta-plane {
+  position: absolute;
+  right: 14%;
+  top: 20%;
+  width: 130px;
+  opacity: 0.9;
+  animation: svcFloatSlow 6.5s ease-in-out infinite;
+}
+
+.services-cta-container {
+  position: relative;
+  z-index: 3;
+}
+
+.services-cta-content {
+  max-width: 680px;
+}
+
+.services-cta-heading {
+  font-size: clamp(2.15rem, 4.2vw, 3.25rem);
+  font-weight: 900;
+  line-height: 1.12;
+  color: var(--svc-white);
+  margin-bottom: 0.9rem;
+  letter-spacing: -0.025em;
+}
+
+.services-cta-supporting {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.92);
+  margin-bottom: 0.85rem;
+}
+
+.services-cta-desc {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: rgba(243, 246, 252, 0.78);
+  margin-bottom: 2.25rem;
+  max-width: 560px;
+}
+
+.services-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.65rem;
+}
+
+.services-cta-phone {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  font-size: 0.92rem;
+  color: rgba(243, 246, 252, 0.72);
+}
+
+.services-cta-phone a {
+  color: var(--svc-gold);
+  font-weight: 800;
+}
+
+.services-cta-phone a:hover {
+  text-decoration: underline;
+}
+
+/* --------------------------------------------------------------------------
+   RESPONSIVE BREAKPOINTS
+   -------------------------------------------------------------------------- */
+@media (max-width: 1080px) {
+  .services-hero-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 2.5rem;
+  }
+
+  .services-hero-title-line {
+    justify-content: center;
+  }
+
+  .services-hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .services-hero-actions {
+    justify-content: center;
+  }
+
+  .services-hero-globe-stage {
+    max-width: 440px;
+  }
+
+  .bento-card-featured,
+  .bento-card-medium,
+  .bento-card-wide,
+  .bento-card-compact {
+    grid-column: span 6;
+  }
+
+  .bento-card-featured .bento-card-inner,
+  .bento-card-wide .bento-card-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .acad-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .services-cta-globe-partial {
+    width: 360px;
+    height: 360px;
+    right: -130px;
+    bottom: -140px;
+    opacity: 0.55;
+  }
+
+  .services-cta-plane {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .roadmap-desktop-track {
+    display: none;
+  }
+
+  .roadmap-mobile-track {
+    display: block;
+  }
+
+  .service-modal-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .services-hero-section {
+    padding: 4rem 0 5.5rem;
+    min-height: auto;
+  }
+
+  .services-hero-globe-stage {
+    max-width: 340px;
+  }
+
+  .hero-float-airplane {
+    width: 105px;
+    top: 2%;
+    right: 0;
+  }
+
+  .hero-float-cap,
+  .hero-float-passport {
+    transform: scale(0.84);
+  }
+
+  .hero-float-compass {
+    display: none;
+  }
+
+  .services-bento-section,
+  .services-roadmap-section,
+  .services-academic-section,
+  .services-cta-section {
+    padding: 4.25rem 0;
+  }
+
+  .bento-card-featured,
+  .bento-card-medium,
+  .bento-card-wide,
+  .bento-card-compact,
+  .bento-card-banner {
+    grid-column: span 12;
+  }
+
+  .bento-card-inner,
+  .bento-card-inner-banner {
+    grid-template-columns: 1fr;
+    padding: 1.65rem;
+    gap: 1.25rem;
+  }
+
+  .service-modal-content-pane,
+  .service-modal-visual-pane {
+    padding: 1.5rem;
+  }
+
+  .services-cta-actions .btn {
+    width: 100%;
+  }
+}
+
+/* Reduced Motion Respect */
+@media (prefers-reduced-motion: reduce) {
+  .hero-float-airplane,
+  .hero-float-cap,
+  .hero-float-passport,
+  .hero-float-compass,
+  .bento-visual-float,
+  .acad-visual-float,
+  .services-cta-plane,
+  .scroll-indicator-wheel,
+  .cta-animated-route {
+    animation: none !important;
+  }
+
+  .bento-service-card,
+  .bento-visual-img,
+  .acad-programme-card,
+  .service-modal-backdrop,
+  .service-modal-panel {
+    transition: none !important;
+  }
+}

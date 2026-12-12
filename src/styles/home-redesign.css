@@ -1,0 +1,433 @@
+/* ==========================================================================
+   Fly Above Sky Consultancy — Home Page Modern 3D & Motion Refinements
+   Scoped to .home-page-root so no other page is affected.
+   ========================================================================== */
+
+.home-page-root {
+  overflow-x: clip;
+}
+
+/* --------------------------------------------------------------------------
+   1. HERO SLIDER ENHANCEMENTS (Background Images, Parallax & Depth)
+   -------------------------------------------------------------------------- */
+.home-page-root .home-hero-enhanced {
+  --hero-px: 0px;
+  --hero-py: 0px;
+}
+
+.home-page-root .hero-slide {
+  transition:
+    opacity 0.95s cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 0.95s ease;
+}
+
+.home-page-root .hero-slide-bg-img {
+  opacity: 0.9;
+  transform: translate3d(var(--hero-px), var(--hero-py), 0) scale(1.09);
+  transition:
+    transform 7.5s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.9s ease;
+  will-change: transform;
+}
+
+.home-page-root .hero-slide.active .hero-slide-bg-img {
+  transform: translate3d(var(--hero-px), var(--hero-py), 0) scale(1.03);
+}
+
+.home-page-root .hero-slide-overlay--left {
+  background:
+    radial-gradient(circle at 82% 24%, rgba(233, 174, 24, 0.16) 0%, transparent 45%),
+    linear-gradient(96deg, rgba(7, 21, 54, 0.94) 0%, rgba(11, 27, 64, 0.84) 48%, rgba(11, 27, 64, 0.42) 100%);
+}
+
+.home-page-root .hero-slide-overlay--right {
+  background:
+    radial-gradient(circle at 18% 28%, rgba(233, 174, 24, 0.16) 0%, transparent 45%),
+    linear-gradient(264deg, rgba(7, 21, 54, 0.94) 0%, rgba(11, 27, 64, 0.84) 48%, rgba(11, 27, 64, 0.42) 100%);
+}
+
+.home-page-root .hero-slide-overlay--center {
+  background:
+    radial-gradient(circle at 50% 45%, rgba(11, 27, 64, 0.76) 0%, rgba(7, 21, 54, 0.92) 100%),
+    radial-gradient(circle at 50% 15%, rgba(233, 174, 24, 0.16) 0%, transparent 55%);
+}
+
+.home-page-root .hero-slide-overlay--editorial {
+  background:
+    radial-gradient(circle at 75% 55%, rgba(233, 174, 24, 0.15) 0%, transparent 52%),
+    linear-gradient(110deg, rgba(7, 21, 54, 0.94) 0%, rgba(11, 27, 64, 0.86) 54%, rgba(16, 35, 75, 0.56) 100%);
+}
+
+/* --------------------------------------------------------------------------
+   2. REDESIGNED "WELCOME TO OUR CONSULTANCY" SECTION
+   -------------------------------------------------------------------------- */
+.home-welcome-section {
+  position: relative;
+  padding: 5.75rem 0;
+  background: linear-gradient(180deg, #FFFFFF 0%, #F3F6FC 100%);
+  overflow: hidden;
+}
+
+.home-welcome-bg-orb {
+  position: absolute;
+  top: -120px;
+  right: -140px;
+  width: 480px;
+  height: 480px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(233, 174, 24, 0.12) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.home-welcome-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.home-welcome-title {
+  font-size: clamp(2rem, 3.6vw, 2.75rem);
+  font-weight: 800;
+  color: var(--color-primary-navy);
+  line-height: 1.16;
+  letter-spacing: -0.025em;
+  margin-bottom: 1.15rem;
+}
+
+.home-welcome-lead {
+  font-size: 1.075rem;
+  line-height: 1.75;
+  color: var(--color-text-muted);
+  margin-bottom: 1.75rem;
+  max-width: 540px;
+}
+
+.home-welcome-lead strong {
+  color: var(--color-primary-navy);
+  font-weight: 700;
+}
+
+.home-welcome-pillars {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 2.15rem;
+}
+
+.home-welcome-pillar-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.55rem 0.95rem;
+  border-radius: 9999px;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 4px 14px rgba(11, 31, 77, 0.04);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-primary-navy);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.home-welcome-pillar-pill:hover {
+  transform: translateY(-2px);
+  border-color: rgba(217, 154, 22, 0.6);
+  box-shadow: 0 8px 20px rgba(11, 31, 77, 0.08);
+}
+
+.home-welcome-pillar-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--color-gold-light);
+  color: var(--color-gold);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-welcome-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+}
+
+/* Layered 3D-Inspired Visual Composition */
+.home-welcome-visual-stage {
+  position: relative;
+  padding: 1.25rem;
+  perspective: 1100px;
+}
+
+.home-welcome-orbit-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 34px;
+  border: 1.5px dashed rgba(217, 154, 22, 0.35);
+  transform: rotate(-3deg);
+  pointer-events: none;
+}
+
+.home-welcome-glow-card {
+  position: absolute;
+  inset: 1.75rem 0.5rem 0.5rem 1.75rem;
+  border-radius: 26px;
+  background: linear-gradient(135deg, rgba(11, 27, 64, 0.92), rgba(21, 45, 89, 0.92));
+  transform: rotate(2.5deg);
+  box-shadow: 0 22px 46px rgba(11, 27, 64, 0.18);
+  pointer-events: none;
+}
+
+.home-welcome-photo-frame {
+  position: relative;
+  z-index: 2;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 4px solid #FFFFFF;
+  box-shadow: 0 24px 50px rgba(11, 27, 64, 0.18);
+  transform: translateZ(0);
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s ease;
+}
+
+.home-welcome-visual-stage:hover .home-welcome-photo-frame {
+  transform: translateY(-6px) rotateX(1.5deg) rotateY(-1.5deg);
+  box-shadow: 0 30px 60px rgba(11, 27, 64, 0.24);
+}
+
+.home-welcome-photo {
+  width: 100%;
+  height: 410px;
+  object-fit: cover;
+  display: block;
+}
+
+.home-welcome-photo-tint {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(11, 27, 64, 0) 50%, rgba(11, 27, 64, 0.36) 100%);
+  pointer-events: none;
+}
+
+.home-welcome-float-top {
+  position: absolute;
+  top: 0.25rem;
+  right: 0.5rem;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.05rem;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(217, 154, 22, 0.45);
+  box-shadow: 0 12px 26px rgba(11, 27, 64, 0.12);
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--color-primary-navy);
+  animation: homeFloatSoft 6s ease-in-out infinite;
+}
+
+.home-welcome-float-badge {
+  position: absolute;
+  bottom: -0.35rem;
+  left: 0.25rem;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 1rem 1.35rem;
+  border-radius: 18px;
+  background: rgba(11, 27, 64, 0.94);
+  backdrop-filter: blur(12px);
+  border: 1.5px solid rgba(233, 174, 24, 0.7);
+  box-shadow: 0 18px 36px rgba(7, 21, 54, 0.28);
+  color: #FFFFFF;
+  animation: homeFloatSoft 6.5s ease-in-out 0.8s infinite;
+}
+
+.home-welcome-badge-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(233, 174, 24, 0.16);
+  color: var(--color-gold-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.home-welcome-badge-title {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #FFFFFF;
+}
+
+.home-welcome-badge-sub {
+  font-size: 0.76rem;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+@keyframes homeFloatSoft {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   3. 7-DESTINATION MODERN GRID & 3D DEPTH CARDS
+   -------------------------------------------------------------------------- */
+.home-page-root .home-destinations-grid-7 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.75rem;
+}
+
+.home-page-root .home-dest-wide-span {
+  grid-column: span 3;
+}
+
+.home-page-root .home-dest-card-3d {
+  border-radius: 24px;
+  background: var(--color-white);
+  border: 1px solid rgba(215, 225, 240, 0.95);
+  box-shadow: 0 10px 28px rgba(11, 27, 64, 0.06);
+  transition:
+    transform 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.38s ease,
+    border-color 0.38s ease;
+}
+
+.home-page-root .home-dest-card-3d:hover {
+  transform: translateY(-9px);
+  box-shadow: 0 24px 52px rgba(11, 27, 64, 0.14);
+  border-color: rgba(233, 174, 24, 0.75);
+}
+
+.home-page-root .home-dest-card-3d .home-dest-media {
+  height: 245px;
+}
+
+.home-page-root .home-dest-card-wide {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  align-items: stretch;
+}
+
+.home-page-root .home-dest-card-wide .home-dest-media {
+  height: 100%;
+  min-height: 270px;
+}
+
+.home-page-root .home-dest-card-wide .home-dest-body {
+  justify-content: center;
+  padding: 2.25rem 2.5rem;
+}
+
+.home-page-root .home-dest-explore-btn {
+  width: 100%;
+}
+
+/* Subtle 3D elevation polish on existing Home service & why cards */
+.home-page-root .service-card,
+.home-page-root .why-card,
+.home-page-root .process-step-card {
+  transition:
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.home-page-root .service-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 22px 44px rgba(11, 27, 64, 0.11);
+}
+
+/* --------------------------------------------------------------------------
+   RESPONSIVE BREAKPOINTS
+   -------------------------------------------------------------------------- */
+@media (max-width: 1080px) {
+  .home-page-root .home-destinations-grid-7 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .home-page-root .home-dest-wide-span {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 960px) {
+  .home-welcome-grid {
+    grid-template-columns: 1fr;
+    gap: 2.75rem;
+  }
+
+  .home-welcome-photo {
+    height: 360px;
+  }
+}
+
+@media (max-width: 720px) {
+  .home-welcome-section {
+    padding: 4.25rem 0;
+  }
+
+  .home-welcome-photo {
+    height: 290px;
+  }
+
+  .home-welcome-float-top {
+    display: none;
+  }
+
+  .home-welcome-float-badge {
+    left: 0.75rem;
+    right: 0.75rem;
+    bottom: -0.5rem;
+    padding: 0.85rem 1rem;
+  }
+
+  .home-welcome-actions .btn {
+    width: 100%;
+  }
+
+  .home-page-root .home-destinations-grid-7 {
+    grid-template-columns: 1fr;
+  }
+
+  .home-page-root .home-dest-wide-span {
+    grid-column: span 1;
+  }
+
+  .home-page-root .home-dest-card-wide {
+    grid-template-columns: 1fr;
+  }
+
+  .home-page-root .home-dest-card-wide .home-dest-media {
+    min-height: 230px;
+    height: 230px;
+  }
+
+  .home-page-root .home-dest-card-wide .home-dest-body {
+    padding: 1.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-welcome-float-top,
+  .home-welcome-float-badge {
+    animation: none !important;
+  }
+
+  .home-welcome-photo-frame,
+  .home-page-root .home-dest-card-3d,
+  .home-page-root .hero-slide-bg-img {
+    transition: none !important;
+  }
+}
